@@ -1,0 +1,29 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+key.properties
+google-services.json
+.dev.vars
+**/credentials*.json
+
+# Flutter / Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+
+# Node / Cloudflare Worker
+node_modules/
+.wrangler/
+
+*-service-account*.json
+service-account*.json
+
+# Firebase emulator logs
+*-debug.log
+
